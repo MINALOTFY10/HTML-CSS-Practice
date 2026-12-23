@@ -1,27 +1,14 @@
 # HTML and CSS Practice
 
-This repository contains four different projects aimed at practicing HTML and CSS. Each project represents a distinct web template or design, and they are structured as follows:
+Four page designs I built to practise layout, from a simple landing page to a full dashboard.
 
-## Projects
+| Folder | What it is |
+|---|---|
+| `01 - Agency Template Website` | Landing page for an agency |
+| `02 - Kasper - One Page Creative PSD Template (Responsive)` | Responsive one-page site built from a PSD design |
+| `03 - Team Protoflio` | Longer landing page with a mega menu, gallery, pricing and events |
+| `04 - Dashboard` | Dashboard with pages for projects, courses, files, friends, plans, profile and settings |
 
-### 1. Agency Template Website
-- A comprehensive website template consisting of various sections:
-  - Project creation and tools setup
-  - Container and font icon implementation
-  - Header and navigation sections
-  - Landing, features, services, portfolio, about, and contact sections
-  - Code improvement and GitHub demo creation
+Built with HTML, CSS, Bootstrap and Font Awesome.
 
-### 2. Kasper - One Page Creative PSD Template (Responsive)
-- A one-page creative template built from a PSD design:
-  - Implementation of header, landing, services, portfolio, about, statistics, skills, pricing, subscribe, and contact sections
-  - Footer creation and final touches
-
-### 3. Team Portfolio
-- An extensive project resembling a team portfolio with multiple sections:
-  - Creation of header, landing, mega menu, articles, gallery, features, testimonials, team members, services, skills, work steps, events, pricing plans, video, statistics, and footer sections
-  - Implementation of RTL (Right-to-Left) support
-
-### 4. Dashboard
-- A dashboard project designed with sections like:
-  - Introduction and sidebar setup for framework creation
+To see one, clone the repository and open the `index.html` inside its folder.
